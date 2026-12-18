@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "name": "Chocolate Gateau",
+    "category": "Cakes",
+    "price": 4990,
+    "rating": 4.9,
+    "weight": 900,
+    "description": "Rich three-layer chocolate sponge with dark ganache and a glossy cocoa glaze.",
+    "image": "https://www.themealdb.com/images/media/meals/tqtywx1468317395.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Carrot Cake",
+    "category": "Cakes",
+    "price": 3490.0,
+    "rating": 4.7,
+    "weight": 850,
+    "description": "Moist spiced carrot sponge with walnuts and a thick cream-cheese frosting.",
+    "image": "https://www.themealdb.com/images/media/meals/vrspxv1511722107.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Battenberg Cake",
+    "category": "Cakes",
+    "price": 3290,
+    "rating": 4.5,
+    "weight": 700,
+    "description": "Pink and yellow checkerboard sponge wrapped in soft almond marzipan.",
+    "image": "https://www.themealdb.com/images/media/meals/ywwrsp1511720277.jpg"
+  },
+  {
+    "id": 4,
+    "name": "New York Cheesecake",
+    "category": "Cheesecakes",
+    "price": 4290,
+    "rating": 5,
+    "weight": 950,
+    "description": "Dense, creamy baked cheesecake on a buttery biscuit base.",
+    "image": "https://www.themealdb.com/images/media/meals/swttys1511385853.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Peanut Butter Cheesecake",
+    "category": "Cheesecakes",
+    "price": 4490.5,
+    "rating": 4.6,
+    "weight": 900,
+    "description": "No-bake cheesecake with salted peanut butter and a chocolate drizzle.",
+    "image": "https://www.themealdb.com/images/media/meals/qtuuys1511387068.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Key Lime Pie",
+    "category": "Pies & Tarts",
+    "price": 2990,
+    "rating": 4.6,
+    "weight": 750,
+    "description": "Zesty lime custard in a graham-cracker crust, topped with whipped cream.",
+    "image": "https://www.themealdb.com/images/media/meals/qpqtuu1511386216.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Pumpkin Pie",
+    "category": "Pies & Tarts",
+    "price": 2790,
+    "rating": 4.4,
+    "weight": 800,
+    "description": "Silky spiced pumpkin filling in flaky shortcrust pastry.",
+    "image": "https://www.themealdb.com/images/media/meals/usuqtp1511385394.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Strawberry Rhubarb Pie",
+    "category": "Pies & Tarts",
+    "price": 3190,
+    "rating": 4.5,
+    "weight": 850,
+    "description": "Sweet strawberries and tart rhubarb under a golden lattice crust.",
+    "image": "https://www.themealdb.com/images/media/meals/178z5o1585514569.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Bakewell Tart",
+    "category": "Pies & Tarts",
+    "price": 2590,
+    "rating": 4.3,
+    "weight": 600,
+    "description": "Shortcrust tart with raspberry jam, almond frangipane and flaked almonds.",
+    "image": "https://www.themealdb.com/images/media/meals/wyrqqq1468233628.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Apple Frangipan Tart",
+    "category": "Pies & Tarts",
+    "price": 2890,
+    "rating": 4.5,
+    "weight": 650,
+    "description": "Thin apple slices baked on almond cream in a crisp tart shell.",
+    "image": "https://www.themealdb.com/images/media/meals/wxywrq1468235067.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Treacle Tart",
+    "category": "Pies & Tarts",
+    "price": 2390,
+    "rating": 4.2,
+    "weight": 600,
+    "description": "Classic British tart with golden syrup, lemon zest and breadcrumbs.",
+    "image": "https://www.themealdb.com/images/media/meals/wprvrw1511641295.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Sticky Toffee Pudding",
+    "category": "Puddings",
+    "price": 1890,
+    "rating": 4.8,
+    "weight": 350,
+    "description": "Warm date sponge soaked in buttery toffee sauce.",
+    "image": "https://www.themealdb.com/images/media/meals/xqqqtu1511637379.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Chocolate Souffle",
+    "category": "Puddings",
+    "price": 2190,
+    "rating": 4.7,
+    "weight": 250,
+    "description": "Light, airy hot chocolate soufflé baked to order.",
+    "image": "https://www.themealdb.com/images/media/meals/twspvx1511784937.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Eton Mess",
+    "category": "Puddings",
+    "price": 1690,
+    "rating": 4.4,
+    "weight": 300,
+    "description": "Crushed meringue, fresh strawberries and whipped cream in a glass.",
+    "image": "https://www.themealdb.com/images/media/meals/uuxwvq1483907861.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Krispy Kreme Donut",
+    "category": "Bakery",
+    "price": 690,
+    "rating": 4.6,
+    "weight": 90,
+    "description": "Soft yeast donut with a thin, melt-in-your-mouth sugar glaze.",
+    "image": "https://www.themealdb.com/images/media/meals/4i5cnx1587672171.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Nanaimo Bars",
+    "category": "Bakery",
+    "price": 1290,
+    "rating": 4.5,
+    "weight": 180,
+    "description": "No-bake bars: chocolate-coconut base, custard layer and chocolate top.",
+    "image": "https://www.themealdb.com/images/media/meals/vwuprt1511813703.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Banana Pancakes",
+    "category": "Bakery",
+    "price": 1490,
+    "rating": 4.3,
+    "weight": 280,
+    "description": "Fluffy banana pancakes served with maple syrup and berries.",
+    "image": "https://www.themealdb.com/images/media/meals/sywswr1511383814.jpg"
+  }
+]
